@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0,<80.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hummbl-lattice"
+version = "0.1.0"
+description = "Domain-specific reasoning operator lattices — validation, rating, and cohort tooling for the Domain120 framework"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+dependencies = []
+
+[project.optional-dependencies]
+test = [
+  "pytest>=8.3.4,<10.0",
+  "ruff>=0.4,<1.0",
+]
+
+[project.scripts]
+hummbl-lattice = "hummbl_lattice.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["hummbl_lattice*"]
+
+[tool.setuptools.package-data]
+hummbl_lattice = ["data/*.json"]
