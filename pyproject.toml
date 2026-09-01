@@ -27,3 +27,13 @@ include = ["hummbl_lattice*"]
 
 [tool.setuptools.package-data]
 hummbl_lattice = ["data/*.json"]
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+
+[[tool.mypy.overrides]]
+module = "tests.*"
+disallow_untyped_defs = false

@@ -18,3 +18,6 @@ ENV/
 *.swp
 .DS_Store
 Thumbs.db
+
+# Shared lint config (symlinked, not committed)
+hummbl_lint_config
