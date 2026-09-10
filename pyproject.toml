@@ -28,6 +28,10 @@ include = ["hummbl_lattice*"]
 [tool.setuptools.package-data]
 hummbl_lattice = ["data/*.json"]
 
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
 [tool.mypy]
 python_version = "3.11"
 warn_return_any = true
