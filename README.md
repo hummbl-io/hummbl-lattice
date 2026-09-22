@@ -19,7 +19,7 @@ Each Domain120 lattice consists of 20–40 reasoning operators organized into si
 | CO | Composition | Combine multiple approaches |
 | DE | Decomposition | Break into independent parts |
 | RE | Recursion | Apply the same move recursively |
-| SY | Synthesis | Find leverage points or emergent patterns |
+| SY | Systems | Find leverage points or emergent patterns |
 
 ## Quick Start
 
