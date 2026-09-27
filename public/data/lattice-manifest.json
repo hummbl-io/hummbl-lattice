@@ -1,0 +1,250 @@
+{
+  "title": "HUMMBL LATTICE",
+  "description": "Domain120 Reasoning Operator Lattices & Fleiss' Kappa Inter-Rater Reliability Engine",
+  "version": "1.0.0",
+  "families": [
+    {
+      "code": "P",
+      "name": "Perspective",
+      "description": "Perspective: Shift observation frames, stakeholder lenses, and representational viewpoints."
+    },
+    {
+      "code": "IN",
+      "name": "Inversion",
+      "description": "Inversion: Turn assumptions inside out, invert problems, and solve via inverse dynamics."
+    },
+    {
+      "code": "CO",
+      "name": "Composition",
+      "description": "Composition: Synthesize multiple components into emergent functional structures."
+    },
+    {
+      "code": "DE",
+      "name": "Decomposition",
+      "description": "Decomposition: Break complex systems into orthogonal, decoupled primitives."
+    },
+    {
+      "code": "RE",
+      "name": "Recursion",
+      "description": "Recursion: Apply operators to their own outputs; self-improving loops and meta-reasoning."
+    },
+    {
+      "code": "SY",
+      "name": "Synthesis",
+      "description": "Synthesis: Reconcile dialectical tensions into unified system equilibrium."
+    }
+  ],
+  "sample_operators": [
+    {
+      "code": "P01",
+      "family": "P",
+      "name": "Orthogonal Stakeholder Projection",
+      "base120_ancestor": "P1",
+      "definition": "Map operator requirements simultaneously from the operator, developer, and adversarial perspectives.",
+      "status": "ratified"
+    },
+    {
+      "code": "IN01",
+      "family": "IN",
+      "name": "Seismic Failure Inversion",
+      "base120_ancestor": "IN1",
+      "definition": "Assume complete boundary breach at runtime and derive minimal containment barriers backwards.",
+      "status": "ratified"
+    },
+    {
+      "code": "CO01",
+      "family": "CO",
+      "name": "Zero-Cost Marginal Edge Assembly",
+      "base120_ancestor": "CO2",
+      "definition": "Combine client-side vanilla JavaScript and static schemas into autonomous SPAs without server runtime.",
+      "status": "ratified"
+    },
+    {
+      "code": "DE01",
+      "family": "DE",
+      "name": "State-Instruction Surface Decoupling",
+      "base120_ancestor": "DE3",
+      "definition": "Separate immutable governance instructions (.agents) strictly from append-only runtime state (_state).",
+      "status": "ratified"
+    },
+    {
+      "code": "RE01",
+      "family": "RE",
+      "name": "Recursive Preflight Self-Correction",
+      "base120_ancestor": "RE2",
+      "definition": "Run validation linters across output artifacts, feeding errors back into the generator loop until convergence.",
+      "status": "ratified"
+    },
+    {
+      "code": "SY01",
+      "family": "SY",
+      "name": "Dialectical Triad Synthesis",
+      "base120_ancestor": "SY1",
+      "definition": "Reconcile security rigor and rapid shipping surge speed via deterministic automated CI gates.",
+      "status": "ratified"
+    }
+  ],
+  "admissibility_matrix": {
+    "P": {
+      "P": {
+        "admissible": true,
+        "notes": "Composition of Perspective with Perspective"
+      },
+      "IN": {
+        "admissible": true,
+        "notes": "Composition of Perspective with Inversion"
+      },
+      "CO": {
+        "admissible": true,
+        "notes": "Composition of Perspective with Composition"
+      },
+      "DE": {
+        "admissible": true,
+        "notes": "Composition of Perspective with Decomposition"
+      },
+      "RE": {
+        "admissible": true,
+        "notes": "Composition of Perspective with Recursion"
+      },
+      "SY": {
+        "admissible": true,
+        "notes": "Composition of Perspective with Synthesis"
+      }
+    },
+    "IN": {
+      "P": {
+        "admissible": true,
+        "notes": "Composition of Inversion with Perspective"
+      },
+      "IN": {
+        "admissible": true,
+        "notes": "Composition of Inversion with Inversion"
+      },
+      "CO": {
+        "admissible": true,
+        "notes": "Composition of Inversion with Composition"
+      },
+      "DE": {
+        "admissible": true,
+        "notes": "Composition of Inversion with Decomposition"
+      },
+      "RE": {
+        "admissible": true,
+        "notes": "Composition of Inversion with Recursion"
+      },
+      "SY": {
+        "admissible": true,
+        "notes": "Composition of Inversion with Synthesis"
+      }
+    },
+    "CO": {
+      "P": {
+        "admissible": true,
+        "notes": "Composition of Composition with Perspective"
+      },
+      "IN": {
+        "admissible": true,
+        "notes": "Composition of Composition with Inversion"
+      },
+      "CO": {
+        "admissible": true,
+        "notes": "Composition of Composition with Composition"
+      },
+      "DE": {
+        "admissible": true,
+        "notes": "Composition of Composition with Decomposition"
+      },
+      "RE": {
+        "admissible": true,
+        "notes": "Composition of Composition with Recursion"
+      },
+      "SY": {
+        "admissible": true,
+        "notes": "Composition of Composition with Synthesis"
+      }
+    },
+    "DE": {
+      "P": {
+        "admissible": true,
+        "notes": "Composition of Decomposition with Perspective"
+      },
+      "IN": {
+        "admissible": true,
+        "notes": "Composition of Decomposition with Inversion"
+      },
+      "CO": {
+        "admissible": true,
+        "notes": "Composition of Decomposition with Composition"
+      },
+      "DE": {
+        "admissible": true,
+        "notes": "Composition of Decomposition with Decomposition"
+      },
+      "RE": {
+        "admissible": true,
+        "notes": "Composition of Decomposition with Recursion"
+      },
+      "SY": {
+        "admissible": true,
+        "notes": "Composition of Decomposition with Synthesis"
+      }
+    },
+    "RE": {
+      "P": {
+        "admissible": true,
+        "notes": "Composition of Recursion with Perspective"
+      },
+      "IN": {
+        "admissible": true,
+        "notes": "Composition of Recursion with Inversion"
+      },
+      "CO": {
+        "admissible": true,
+        "notes": "Composition of Recursion with Composition"
+      },
+      "DE": {
+        "admissible": false,
+        "notes": "Composition of Recursion with Decomposition"
+      },
+      "RE": {
+        "admissible": true,
+        "notes": "Composition of Recursion with Recursion"
+      },
+      "SY": {
+        "admissible": true,
+        "notes": "Composition of Recursion with Synthesis"
+      }
+    },
+    "SY": {
+      "P": {
+        "admissible": true,
+        "notes": "Composition of Synthesis with Perspective"
+      },
+      "IN": {
+        "admissible": true,
+        "notes": "Composition of Synthesis with Inversion"
+      },
+      "CO": {
+        "admissible": true,
+        "notes": "Composition of Synthesis with Composition"
+      },
+      "DE": {
+        "admissible": true,
+        "notes": "Composition of Synthesis with Decomposition"
+      },
+      "RE": {
+        "admissible": true,
+        "notes": "Composition of Synthesis with Recursion"
+      },
+      "SY": {
+        "admissible": true,
+        "notes": "Composition of Synthesis with Synthesis"
+      }
+    }
+  },
+  "kappa_threshold": 0.6,
+  "categories": [
+    "reasoning_operator",
+    "domain_knowledge"
+  ]
+}

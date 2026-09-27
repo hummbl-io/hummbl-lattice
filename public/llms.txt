@@ -1,0 +1,21 @@
+# HUMMBL LATTICE
+> Domain120 Reasoning Operator Lattices & Fleiss' Kappa Validation Engine
+> Canonical Edge Surface: https://lattice.hummbl.dev
+
+## Overview
+HUMMBL Lattice formalizes domain-specific reasoning operators derived from the Base120 foundational models. Governed by the PIN CO DE RE SY hexagonal operator architecture (Perspective, Inversion, Composition, Decomposition, Recursion, Synthesis), lattices model problem-solving topologies as directed acyclic graphs (DAGs) verified via Fleiss' kappa inter-rater reliability.
+
+## The Six Families
+- **P** (Perspective): Perspective: Shift observation frames, stakeholder lenses, and representational viewpoints.
+- **IN** (Inversion): Inversion: Turn assumptions inside out, invert problems, and solve via inverse dynamics.
+- **CO** (Composition): Composition: Synthesize multiple components into emergent functional structures.
+- **DE** (Decomposition): Decomposition: Break complex systems into orthogonal, decoupled primitives.
+- **RE** (Recursion): Recursion: Apply operators to their own outputs; self-improving loops and meta-reasoning.
+- **SY** (Synthesis): Synthesis: Reconcile dialectical tensions into unified system equilibrium.
+
+## Stopping Rule & Fleiss' Kappa (Severe Test 2)
+Cross-rating consensus threshold: kappa >= 0.60 (Substantial Agreement per Landis & Koch).
+
+## Endpoints
+- JSON Manifest: `https://lattice.hummbl.dev/data/lattice-manifest.json`
+- Python Package: `pip install hummbl-lattice`

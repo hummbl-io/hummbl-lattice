@@ -1,0 +1,6 @@
+# Cloudflare Pages configuration for lattice.hummbl.dev
+# Generated during edge deployment expansion surge
+
+name = "hummbl-lattice"
+compatibility_date = "2026-09-27"
+pages_build_output_dir = "public"
