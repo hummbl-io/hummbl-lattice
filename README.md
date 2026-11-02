@@ -102,4 +102,4 @@ Domain120 lattices are validated against three severe tests:
 
 ## License
 
-Apache 2.0. Copyright 2026 HUMMBL, LLC.
+Apache 2.0. Copyright 2026 HUMMBL.
