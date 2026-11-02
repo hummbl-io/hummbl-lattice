@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Domain-specific reasoning operator lattices — validation, rating, and cohort tooling for the Domain120 framework"
 readme = "README.md"
 requires-python = ">=3.11"
-license = "Apache-2.0"
+license = "Proprietary"
 license-files = ["LICENSE", "NOTICE"]
 dependencies = []
 
